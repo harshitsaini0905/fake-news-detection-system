@@ -1,0 +1,9 @@
+R packages required:
+- shiny
+- tm
+- ggplot2
+- readr
+- dplyr
+- tokenizers
+- keras
+- tensorflow
